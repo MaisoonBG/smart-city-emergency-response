@@ -1,0 +1,3 @@
+H001|12|6|Trauma;Cardiology;General Surgery
+H002|8|4|Pediatrics;Burns;Emergency Medicine
+H003|20|10|Neurology;Orthopedics;Intensive Care
