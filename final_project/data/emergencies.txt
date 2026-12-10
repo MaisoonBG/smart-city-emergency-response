@@ -1,0 +1,2 @@
+E001|Tahrir Square, Cairo|2026-12-03T09:30:00|Car collision on the main road|Traffic Accident|High|2|REPORTED||
+E002|Maadi Corniche|2026-12-03T11:05:00|Person collapsed in the street|Medical|Critical|1|VERIFIED||
